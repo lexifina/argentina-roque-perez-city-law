@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/roque-perez/acts",
+ "path": "argentina/buenos-aires/roque-perez/acts",
+ "acts": 205,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Roque Pérez (SIBOM)",
+ "name": "Roque Pérez",
+ "code": "AR-B-ROQUE-PEREZ",
+ "language": "es",
+ "coverage": "205 acts, 205 dated versions from 2017-03-04 to 2026-09-09; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-03-04",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Boletín Oficial Municipal de Roque Pérez (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
